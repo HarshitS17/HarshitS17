@@ -1,6 +1,12 @@
 # Harshit Saini
 
-Computer Science student at Chandigarh University, graduating in 2027. I mostly build backend systems with Java and Spring Boot, with an interest in APIs, distributed systems, and working with data at scale.
+# Harshit Saini
+
+Computer Science undergraduate, graduating in 2027.
+
+I build backend systems, event-driven architectures and developer infrastructure, with a focus on reliability, performance and real-world engineering problems.
+
+Currently exploring distributed systems, financial intelligence, cloud infrastructure and fault-tolerant software.
 
 ## Projects
 
