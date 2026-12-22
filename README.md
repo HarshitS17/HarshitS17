@@ -1,6 +1,5 @@
 # Harshit Saini
 
-# Harshit Saini
 
 Computer Science undergraduate, graduating in 2027.
 
